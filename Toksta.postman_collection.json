@@ -1,0 +1,779 @@
+{
+	"info": {
+		"_postman_id": "804c7bae-a0ba-4fff-aef9-608966b5c5f6",
+		"name": "Toksta",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45558073",
+		"_collection_link": "https://orange-meadow-201748.postman.co/workspace/New-Team-Workspace~2d4de494-e862-4900-8959-f04d4cc5c8dd/collection/45558073-804c7bae-a0ba-4fff-aef9-608966b5c5f6?action=share&source=collection_link&creator=45558073"
+	},
+	"item": [
+		{
+			"name": "Signup With Email",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Sourav Samanta",
+							"type": "text"
+						},
+						{
+							"key": "user_name",
+							"value": "sourav.samanta@12366",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "sou@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "file",
+							"type": "file",
+							"src": "///SSILAD/folder redirection/maity.ankur/Pictures/Screenshots/Screenshot (1).png"
+						},
+						{
+							"key": "password",
+							"value": "Sourav@123",
+							"type": "text"
+						},
+						{
+							"key": "fcm_token",
+							"value": "dfdgdf",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}sign-up-with-email",
+					"host": [
+						"{{base_url}}sign-up-with-email"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SignUp With Phone(SEND OTP)",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"country_code\": \"+91\",\r\n    \"mobile_number\" : 9999999999\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}sign-up-with-mobileno",
+					"host": [
+						"{{base_url}}sign-up-with-mobileno"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Sign Up Update Data",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Sourav Samanta",
+							"type": "text"
+						},
+						{
+							"key": "user_name",
+							"value": "s.samamta",
+							"type": "text"
+						},
+						{
+							"key": "mobile_number",
+							"value": "9999999999",
+							"type": "text"
+						},
+						{
+							"key": "file",
+							"type": "file",
+							"src": "///SSILAD/folder redirection/maity.ankur/Pictures/Screenshots/Screenshot (3).png"
+						},
+						{
+							"key": "otp",
+							"value": "5752",
+							"type": "text"
+						},
+						{
+							"key": "country_code",
+							"value": "+91",
+							"type": "text"
+						},
+						{
+							"key": "fcm_token",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}sign-up-update-data",
+					"host": [
+						"{{base_url}}sign-up-update-data"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login With Email",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\" : \"sou@gmail.com\",\r\n    \"password\": \"Sourav@123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}login-with-email",
+					"host": [
+						"{{base_url}}login-with-email"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Profile",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiZGI0YTUxNzZiMTA4ODg0ZmFlNWFiZDhmYjg2M2Y3YmFkODc3YmE5NjExNmUyZDI0MzFjNzZlNGY4NTQ2YzJlYTYwNGZkYWI0ZjVlNzQ3MTYiLCJpYXQiOjE3NTg3ODQ4NzQuNjIzMzU4LCJuYmYiOjE3NTg3ODQ4NzQuNjIzMzYsImV4cCI6MTc5MDMyMDg3NC42MDIxNjMsInN1YiI6IjQiLCJzY29wZXMiOltdfQ.gHmPBqgI73Dx-OHFqX7o191kDFpkZj0tG6oxCYIIew3bL8u-CoQKkr6LFYg-cuWZx_I9baB_xkSSr5akjq9jj9xFSZ5l6dBAFO93GvpT8kRI3lrpIE9xzaQCbgZAWoWMkQneA6i-__4IOzsSsjYKd62R1utzeQAjgngPJKpGd9Aa3maNERxUZWnoGV6LPnVmBgV7fFy1hIBHESQHIbaXiM8xzmaRWpow71mIOLWs-5OOImR8F1VadQjmZDU_JVm1Og82CEjM7VhzYUyUcSOg0AnW5uACWa8IzMHV-iX7MsnMrQi15wm5GYwFPTfKX2GRoH67zB4dn3llPhMcjbh5FZvz831uusd4IJB_OcxK_yNz55K__NXS6F2QwdDV68hVV9P2QC6UzcCcFMtvsiKr8jIrJUsqDNzVAvfkkOSWb6RGVNclkbdMiui1QMT3W3uPYKNFiB0BfIP1wuIFwsvaF3b-sGX81hlDhyvXmIty9Dzd4IKplS2l9NIgCKv_DyGrj3RYz4GpIDX7-XVt0fJgAeU0zMbK5ns4SYSpleGTqBEJ296OXbfhp8PMbD8NQX4zIEvJGiDuzfRnE0FQ6wwUrs-GbZM2Prx2_BPBWLa8ASRE6bQAisVRUSAxudPEjUy4EIEB5-XreMkricxq6tO2uLkEWNWwa99XYh8LTwSu164",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "{{base_url}}get-profile",
+					"host": [
+						"{{base_url}}get-profile"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Profile",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiOWFhYmEzODk1NjRhMTJkMGM3Y2U5YzMzZTc1N2VlOWQzOTMyOWMzMTExY2E2ZTk4MTcwNjZkODI5MGI4MWZmODdhMTZjNTE1YmJmZTU4ODgiLCJpYXQiOjE3NTc3ODc0NjQuNjU5MjEzLCJuYmYiOjE3NTc3ODc0NjQuNjU5MjE3LCJleHAiOjE3ODkzMjM0NjQuNjE3MTg2LCJzdWIiOiI0Iiwic2NvcGVzIjpbXX0.JDnSNQ_L9-tZYF7burLEbWmwdrT-NIwkKb3Py4Dfzv4cuvNGYq6spvV_5qbJcLIH3iTF2P49WSjkvt_iWhrfpAgbMe4IBjyfeo-3g_Yfb3-nY3eZeeYXnKK8aLSysHD7AUUgdY5VmvQi7m-Rgz8Pc3MK_wauUekgTTBDMWZaA-98SCmaxFC7gV9n81X5HqilTxupKCiuUQlkAtA-RaStJ33E75c99CKKVQEnjEY3hrtVzkT3IBTUjQemepf2I12Ht7g3FRPpbG6b62pLuJPGiVPcWjDI6_NnWpQGXFcoydKY9W2f4vqVX1DYxDYTj16sNeLGytzl_6I1nh3cxCt_YYsuoSXufRMBDCeBBRbqnVRMNLur6ETozJVbxouiBVYIhzIpd8W6f-51TCogbalAox-HFswzsag9EzHT6VLjWHuA5kNwZefO6b0GkLLdmPTYgmmZ7b9RPI4pgh4czKW053J_9orpIwlYvQHZ-xL2WkYE8SMeRs2VpFpw2X5tzbHY3S_FYmP_IeafYkEWMkmuELFFS3Cqe5WYSM6-DQdXVz_o4Ooz2-F91igvYEu4zGNN96zD9oM1YB4KTVBRi_UGw19_pnAgYpQWC4O9Z03yJWYWTEIukFXjijpH16zOVF3pXHRYczC_A2UC0wTaeEpUu4oShBiSGCi4SQFmq3K3orE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "gfhfghfgfg",
+							"type": "text"
+						},
+						{
+							"key": "profile_image",
+							"type": "file",
+							"src": "///SSILAD/folder redirection/maity.ankur/Pictures/Screenshots/Screenshot (1).png"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}update-profile",
+					"host": [
+						"{{base_url}}update-profile"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "User List",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiNjU0NzljMmRhNzQ3MWU0MGU5NTc1ZGIzMDk4ODY0ZjNiOTAxYzhiMDY3MDE1MjllN2E0NjFkOGQwNjhiZDdjMGU0OGY1YjkyNTllM2U1YmQiLCJpYXQiOjE3NTg2MjM3NDAuOTU3NzU1LCJuYmYiOjE3NTg2MjM3NDAuOTU3NzYsImV4cCI6MTc5MDE1OTc0MC45MzUxNjksInN1YiI6IjQiLCJzY29wZXMiOltdfQ.i76MdLzbPiW6Ky-wUQjTS2iLEhpWfrSspoDhK6EHDc21V1NxIQ6IyANoo8jw1Rd56RrOPesqZzyj-eRq_LRFV8q8eF8ALRZyCd0zMrg70N3xjH5U7bmK-PW-e5Ppyq54CnjrnvTlSgsoKZh4OVk95NAlsW-99KBgF0BUsJmpvKeQtd7EfiMXJjSv38hXLFMME7_PdPxaH0TJPx9eqVhujicss9K5mURDCRXIZO-_hAXh6V-BmJ2E40ochKmv9cQNoPbCMrLVQkPkRjMcwCpJh8GUvTMfj5Fja3guQcoLwfENEq4uKQV0WJYoci3YjGmTxQVvMasRfPDqJMbYJPmjZY_AsFKRO5mlumJgxZv8_gtY6Zmaw8NvRKjk6MGatgKurBfhrXHC0YX9-u3WPa3F7EpCqoR0Zvs-0O5QJN0Osx4rw1-5tdwQ9mwlkmMUSwMfOIbz1UURsscwE8cl4xZO31Q5v3EGeiqeYpELZLygPQj2_2gpLddVMxkYpT3d-F-aenIvoae4BNjTXmDDF5TfIJpNSYLpwD1EdWTEcouW8K2xCD1VeOutfIZUVAYslqAJu2PBcF3-bevY0ibrFk5zB-M2LzQEVkwvir95h5yQKQLd9HtAfBYv2VHD5fqkcmCVLNQQZhrGohu-zuhle3XooRdht4AlzElYAYrXYIMIyZQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"user_type\": 3               // All customer\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}user/list",
+					"host": [
+						"{{base_url}}user"
+					],
+					"path": [
+						"list"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Edit POST",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiODBlOWMzNjNkMTJlMTk1ZWFmYjBkMzkyYjRjNmNjMjQyMTczNTUzNmI2NjQxYWFkNDYyZDU5MTQ3OWU4OGRjM2ViM2FkMzgzYjUyOTU4OTgiLCJpYXQiOjE3NTg1NjQ3OTYuNTAzMzEsIm5iZiI6MTc1ODU2NDc5Ni41MDMzMTEsImV4cCI6MTc5MDEwMDc5Ni40OTk5NjYsInN1YiI6IjExIiwic2NvcGVzIjpbXX0.EKEbAqeRqLJQsHfIkbdJepOVTUFOYntOMabo8a-eq7kYJolBQzZqwQURVC0IpSZcrzGGw-ywT5BeflbMMa3WGw5NioXq8IOaTvoMFVYuXgVRKihFBjRl-4lYMRiRI1RHiTfUDkoBSgDAEZwGC5AYzEIUrxlNeEnG4Y7BrBps_Fc_rgGFI8LUMJ6epuLNaTfOAoLia0SefsvDU-8vtUxW5Zt3kvSAvVT8Lv6c3_fcl4I9LwyNgiba1OYRAdd6sLN0K0vEgE4dku4O-_-ZLwSBfP-OaYMi9JEwYV05-C31cuf4dn-iykuvJS-DCVmjnVDMs3Eu1j4MjDjRXi2HRG01cfa0aLYuNoaKx-ERElQztduIEnOZGYfkJw3dzmsP6OcxUyWGotG3WltqciLMvItq6-4EjHe5Ejcuqf6WNl7hlvLNIGDEC7Xdrb0RIIRdr73EaG6r4War2rPaX3SRB3wo7oJJxAyZ2KfoMb37fw-ooTR0LkD4tl1i4B1_p7SItVHSGR2Lo-e4ManQXkpgXU-2GbYzxP4JmaskBS0lydfBLpQrDjNLlY64i_2romHR5slP6MYaxSWNeDWmkrgGEZJokDl-m_dUcfIfbID1pL3joJHzGAp6oK1exa76s5829esXps94QT0eRr-dgb2uYgtcY1MJG2JmzFF12b2M2wz0bYg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "My first post",
+							"type": "text"
+						},
+						{
+							"key": "file[]",
+							"type": "file",
+							"src": "///SSILAD/folder redirection/maity.ankur/Downloads/file_example_MP4_1920_18MG.mp4"
+						},
+						{
+							"key": "uuid",
+							"value": "02c74349-cde4-4c24-af85-71fe67c1018e",
+							"description": "only need edit time",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}add-edit-post",
+					"host": [
+						"{{base_url}}add-edit-post"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "My Post",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiMjFhYzNiMjU0ODk5ZmVhNzE3NDY2ZTBjN2VlNWU0ZGM0MjRjMDk2ZjMzZWFkNzVlNjAxNTg3YTJhMDFiNjBlNTZlOTdkNWYzNTliNGZiNTYiLCJpYXQiOjE3NTg1MzU5NjcuMzk4NzY5LCJuYmYiOjE3NTg1MzU5NjcuMzk4NzcyLCJleHAiOjE3OTAwNzE5NjcuMzc3Njk3LCJzdWIiOiI0Iiwic2NvcGVzIjpbXX0.fPGVw6KQ0EiObqt92qGm-uj-EgDfI047wzlbhKI-AuMWJiuLvcgJM2r9TTyGdrtOsNKXAcP2TgbJ8evR5Acr7dWdDOdZ-8WdytWcE2HmJGP_eGm23PKkXSdvL_pRVCpKgpUhWgMcOkq7YjPnanksEnlpdsgd61j9VC_Jzgr-ts7W9q-NqcYVXCD7wEHObCWO_XFFTzamvy5aVZWpxXASw3MxSf2fDQcPXFgb4q6WoQgNtpDIfoaQ7DP3dgfT1pYxvSgUsQfW5dKyiAe6H4XvdjwTnmIY0JgxDIgwp5zdTKdWQdtew7eRwCXaMb6PwFor3wiRlDMzUwPSY45yWSXMOJWEEEQe8hXTqBmbsh5kCp_e0z7NA7zm_3ijVHf3J2fyBEOTlGmmjuOZtn1MYVXL4K_ABoDuED6vd0C6XjpPR-5tekkA_f7UrfjZeKYd3XlWOy9KQ7gopMOMPdxVp-vcKmlFfKYX_B8KNRkPFYzf3XckqCSCytsBBmUFDKnP0hTlK972199ptPhf-ww7vgIXOs9nJsztZgkheD64f1wPCqc9Pd6vwltybFPFOOXNw2glp-nTw6DxBAF2fPFnDbRuPSP1ELahlZmDczuLV24R08JCmlaZhZlEr6C6ERrPEYzcvU-V5LWitHuWqpGMbm_ju_GR8f7bylwpU-AUocH86t8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}my-post",
+					"host": [
+						"{{base_url}}my-post"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Edit Reel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiMjFhYzNiMjU0ODk5ZmVhNzE3NDY2ZTBjN2VlNWU0ZGM0MjRjMDk2ZjMzZWFkNzVlNjAxNTg3YTJhMDFiNjBlNTZlOTdkNWYzNTliNGZiNTYiLCJpYXQiOjE3NTg1MzU5NjcuMzk4NzY5LCJuYmYiOjE3NTg1MzU5NjcuMzk4NzcyLCJleHAiOjE3OTAwNzE5NjcuMzc3Njk3LCJzdWIiOiI0Iiwic2NvcGVzIjpbXX0.fPGVw6KQ0EiObqt92qGm-uj-EgDfI047wzlbhKI-AuMWJiuLvcgJM2r9TTyGdrtOsNKXAcP2TgbJ8evR5Acr7dWdDOdZ-8WdytWcE2HmJGP_eGm23PKkXSdvL_pRVCpKgpUhWgMcOkq7YjPnanksEnlpdsgd61j9VC_Jzgr-ts7W9q-NqcYVXCD7wEHObCWO_XFFTzamvy5aVZWpxXASw3MxSf2fDQcPXFgb4q6WoQgNtpDIfoaQ7DP3dgfT1pYxvSgUsQfW5dKyiAe6H4XvdjwTnmIY0JgxDIgwp5zdTKdWQdtew7eRwCXaMb6PwFor3wiRlDMzUwPSY45yWSXMOJWEEEQe8hXTqBmbsh5kCp_e0z7NA7zm_3ijVHf3J2fyBEOTlGmmjuOZtn1MYVXL4K_ABoDuED6vd0C6XjpPR-5tekkA_f7UrfjZeKYd3XlWOy9KQ7gopMOMPdxVp-vcKmlFfKYX_B8KNRkPFYzf3XckqCSCytsBBmUFDKnP0hTlK972199ptPhf-ww7vgIXOs9nJsztZgkheD64f1wPCqc9Pd6vwltybFPFOOXNw2glp-nTw6DxBAF2fPFnDbRuPSP1ELahlZmDczuLV24R08JCmlaZhZlEr6C6ERrPEYzcvU-V5LWitHuWqpGMbm_ju_GR8f7bylwpU-AUocH86t8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "Lorem Ipsumfvdfvdf",
+							"type": "text"
+						},
+						{
+							"key": "file[]",
+							"type": "file",
+							"src": [
+								"///SSILAD/folder redirection/maity.ankur/Pictures/Screenshots/Screenshot (1).png",
+								"///SSILAD/folder redirection/maity.ankur/Pictures/Screenshots/Screenshot (2).png"
+							],
+							"disabled": true
+						},
+						{
+							"key": "uuid",
+							"value": "a77941ec-690f-4a9f-8bea-e19edc1d95d9",
+							"description": "need edit time",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}add-edit-reel",
+					"host": [
+						"{{base_url}}add-edit-reel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "My reels",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiMjFhYzNiMjU0ODk5ZmVhNzE3NDY2ZTBjN2VlNWU0ZGM0MjRjMDk2ZjMzZWFkNzVlNjAxNTg3YTJhMDFiNjBlNTZlOTdkNWYzNTliNGZiNTYiLCJpYXQiOjE3NTg1MzU5NjcuMzk4NzY5LCJuYmYiOjE3NTg1MzU5NjcuMzk4NzcyLCJleHAiOjE3OTAwNzE5NjcuMzc3Njk3LCJzdWIiOiI0Iiwic2NvcGVzIjpbXX0.fPGVw6KQ0EiObqt92qGm-uj-EgDfI047wzlbhKI-AuMWJiuLvcgJM2r9TTyGdrtOsNKXAcP2TgbJ8evR5Acr7dWdDOdZ-8WdytWcE2HmJGP_eGm23PKkXSdvL_pRVCpKgpUhWgMcOkq7YjPnanksEnlpdsgd61j9VC_Jzgr-ts7W9q-NqcYVXCD7wEHObCWO_XFFTzamvy5aVZWpxXASw3MxSf2fDQcPXFgb4q6WoQgNtpDIfoaQ7DP3dgfT1pYxvSgUsQfW5dKyiAe6H4XvdjwTnmIY0JgxDIgwp5zdTKdWQdtew7eRwCXaMb6PwFor3wiRlDMzUwPSY45yWSXMOJWEEEQe8hXTqBmbsh5kCp_e0z7NA7zm_3ijVHf3J2fyBEOTlGmmjuOZtn1MYVXL4K_ABoDuED6vd0C6XjpPR-5tekkA_f7UrfjZeKYd3XlWOy9KQ7gopMOMPdxVp-vcKmlFfKYX_B8KNRkPFYzf3XckqCSCytsBBmUFDKnP0hTlK972199ptPhf-ww7vgIXOs9nJsztZgkheD64f1wPCqc9Pd6vwltybFPFOOXNw2glp-nTw6DxBAF2fPFnDbRuPSP1ELahlZmDczuLV24R08JCmlaZhZlEr6C6ERrPEYzcvU-V5LWitHuWqpGMbm_ju_GR8f7bylwpU-AUocH86t8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}my-reels",
+					"host": [
+						"{{base_url}}my-reels"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Post",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiYjcxZTM5YjQ2NmRhOWFjMzk4YmI5MGJlNDhkNjA3NTFjZGU3MDU5ZjBhZjBlZTkwOTRjYTY3YzU2NWQ0ZTNiZjY4YjNiNzExMTRmNzZkMjkiLCJpYXQiOjE3NTg1NDA3NjkuMTAxOTE5LCJuYmYiOjE3NTg1NDA3NjkuMTAxOTIxLCJleHAiOjE3OTAwNzY3NjkuMDc0ODY5LCJzdWIiOiI0Iiwic2NvcGVzIjpbXX0.WipcBq-REAdT5vwRWhaZNuf9ShUr67IttGgXGXMLXL7dv_Y4fEiUF_Ge1WNSHLezLQWFv3sShtV9Jt-o2HdSL6XEEzyNIFWLxcVgq4nQ8vhVkEdNxagwHoXjhPLeoV79wo80vKfATp_lAdSrJSKTqRa6CceyGtvU4JezfnK8pnrlBj5nO0wYbS6hW76m8Qgoq1oPqkx6N_-ZOej6cMciF1o5EhGnV4dbHsyDhibEyRX_XlZzffJFpjKYN27k4fkRRl43ujZ0seAMUyyIQosPGzt1_3iVsj-_ULoxa4siG8-f5d82y4lELK06tC6qpZcLdiN5SXDzVhvbxhJ314PabJDysh4lc_4X7_u6cxaTQ7gAQl0eGjz70dZUwgy2UxiSU1HKX-z2G6W_0C6PuEtDnn_zcplu0gj4ywBLuAKObAGWHnM386jqL1a-dEZtBF_fZQFIwuLkvRVrPAqdYgRnsy0v6FwZwUuzb95Pcs3OY20QEM5fpyw1P02r2td1v903Va2ExEtqcBmIna4e75eYpFUYZiL3EnLhZw4Tj_neJ2aPDv4LVna7AqZoJQWXBnAWNccNjZFSYfKjmow2mrsajnWfkMd6x12inDAgEPwt1ZWK3O6fP8ydSfVqiXUu83S7NYJzZjy8xqrKk-MwOZ4Ooz-3Tc2HbPurUq9P141ih3o",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"uuid\" : \"ac92b542-0756-4e63-9a76-db0c73b72585\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}delete-post",
+					"host": [
+						"{{base_url}}delete-post"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Reel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiYjcxZTM5YjQ2NmRhOWFjMzk4YmI5MGJlNDhkNjA3NTFjZGU3MDU5ZjBhZjBlZTkwOTRjYTY3YzU2NWQ0ZTNiZjY4YjNiNzExMTRmNzZkMjkiLCJpYXQiOjE3NTg1NDA3NjkuMTAxOTE5LCJuYmYiOjE3NTg1NDA3NjkuMTAxOTIxLCJleHAiOjE3OTAwNzY3NjkuMDc0ODY5LCJzdWIiOiI0Iiwic2NvcGVzIjpbXX0.WipcBq-REAdT5vwRWhaZNuf9ShUr67IttGgXGXMLXL7dv_Y4fEiUF_Ge1WNSHLezLQWFv3sShtV9Jt-o2HdSL6XEEzyNIFWLxcVgq4nQ8vhVkEdNxagwHoXjhPLeoV79wo80vKfATp_lAdSrJSKTqRa6CceyGtvU4JezfnK8pnrlBj5nO0wYbS6hW76m8Qgoq1oPqkx6N_-ZOej6cMciF1o5EhGnV4dbHsyDhibEyRX_XlZzffJFpjKYN27k4fkRRl43ujZ0seAMUyyIQosPGzt1_3iVsj-_ULoxa4siG8-f5d82y4lELK06tC6qpZcLdiN5SXDzVhvbxhJ314PabJDysh4lc_4X7_u6cxaTQ7gAQl0eGjz70dZUwgy2UxiSU1HKX-z2G6W_0C6PuEtDnn_zcplu0gj4ywBLuAKObAGWHnM386jqL1a-dEZtBF_fZQFIwuLkvRVrPAqdYgRnsy0v6FwZwUuzb95Pcs3OY20QEM5fpyw1P02r2td1v903Va2ExEtqcBmIna4e75eYpFUYZiL3EnLhZw4Tj_neJ2aPDv4LVna7AqZoJQWXBnAWNccNjZFSYfKjmow2mrsajnWfkMd6x12inDAgEPwt1ZWK3O6fP8ydSfVqiXUu83S7NYJzZjy8xqrKk-MwOZ4Ooz-3Tc2HbPurUq9P141ih3o",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"uuid\": \"\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}delete-reel",
+					"host": [
+						"{{base_url}}delete-reel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Universal Post",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiNjU0NzljMmRhNzQ3MWU0MGU5NTc1ZGIzMDk4ODY0ZjNiOTAxYzhiMDY3MDE1MjllN2E0NjFkOGQwNjhiZDdjMGU0OGY1YjkyNTllM2U1YmQiLCJpYXQiOjE3NTg2MjM3NDAuOTU3NzU1LCJuYmYiOjE3NTg2MjM3NDAuOTU3NzYsImV4cCI6MTc5MDE1OTc0MC45MzUxNjksInN1YiI6IjQiLCJzY29wZXMiOltdfQ.i76MdLzbPiW6Ky-wUQjTS2iLEhpWfrSspoDhK6EHDc21V1NxIQ6IyANoo8jw1Rd56RrOPesqZzyj-eRq_LRFV8q8eF8ALRZyCd0zMrg70N3xjH5U7bmK-PW-e5Ppyq54CnjrnvTlSgsoKZh4OVk95NAlsW-99KBgF0BUsJmpvKeQtd7EfiMXJjSv38hXLFMME7_PdPxaH0TJPx9eqVhujicss9K5mURDCRXIZO-_hAXh6V-BmJ2E40ochKmv9cQNoPbCMrLVQkPkRjMcwCpJh8GUvTMfj5Fja3guQcoLwfENEq4uKQV0WJYoci3YjGmTxQVvMasRfPDqJMbYJPmjZY_AsFKRO5mlumJgxZv8_gtY6Zmaw8NvRKjk6MGatgKurBfhrXHC0YX9-u3WPa3F7EpCqoR0Zvs-0O5QJN0Osx4rw1-5tdwQ9mwlkmMUSwMfOIbz1UURsscwE8cl4xZO31Q5v3EGeiqeYpELZLygPQj2_2gpLddVMxkYpT3d-F-aenIvoae4BNjTXmDDF5TfIJpNSYLpwD1EdWTEcouW8K2xCD1VeOutfIZUVAYslqAJu2PBcF3-bevY0ibrFk5zB-M2LzQEVkwvir95h5yQKQLd9HtAfBYv2VHD5fqkcmCVLNQQZhrGohu-zuhle3XooRdht4AlzElYAYrXYIMIyZQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}universal-post",
+					"host": [
+						"{{base_url}}universal-post"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Like In Feed With Post",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiMWQ3ZTEzNzM3ZGQ3MmU0Y2FkN2ViZTg0MmU0YTNjOWRkNmI0NTE3MmI0OTZkZDYxMWQ2YjJlNWVjZGU1MjYxMjc1MGIyZGQwZjdiMWRjNGUiLCJpYXQiOjE3NTg2MjM1NzkuNzQ5OTE4LCJuYmYiOjE3NTg2MjM1NzkuNzQ5OTIsImV4cCI6MTc5MDE1OTU3OS43MzUwNTYsInN1YiI6IjQiLCJzY29wZXMiOltdfQ.cKhp1MAEkbIsovi-3AYs6Zv6XM8MRTG6SsdRsoycerrhO1si89quoD97TrDda0sJjdyAgpogq1Y9igapbz5ZszuB_hEw-FRFDzeJ9q6DsqF0sT1ci7lxvXx8CmTctI5wGe8K61N7dE5Ri7QilbsTj4x6XYgewNN2eqfCYV3NISot4KRcqlggQVuz7F0kIWrxidmZ8p0yyBmDcRmWWpKycpVHfa9u3FldVYMt24W_jobkVN4HRPznNXOTNzgsJzoLvzdkeQVxi1S7VdLXJ73XWc3ML9XbGA3TIC0zMsnUrc-r7DmOulgI5E-kp1cTUfocxWSf7zxSB552Goqs6PHplxi59WaoY94fOtn_mtRRFfGRxWO7xeExL5xxO-bQfqT0oRJG_oMIz2W9WWgVoUj19AbO3zDLNjum2ub3Thu5anMe_SbT0vfgCUYYvOxr4CpFeGC5txQCXIX_1FrjV9FOl5Tk4Ytii5-ZW7EC2rEG5mtz2tdZJNXVIj4wE3b2pIB6i79hOQbjy1wx4RmbKFFpbT9VraXKtRo_oYtqVJW6TWBDGiDOj5c3Jc1oTeJoyYVIU3sPnrvt0JQYlR7xYQABOz_qQZBea8qWV2_NrXC654U_T5fdSoZHSXaK8JUYven2aJ8OWdTfRe9UhfnIRHbU7nzzYTgDwbGWWRjfyDpwgNU",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"post_uuid\": \"02c74349-cde4-4c24-af85-71fe67c1018e\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}add-like-in-post",
+					"host": [
+						"{{base_url}}add-like-in-post"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Comment InFeedWithPost",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiNjU0NzljMmRhNzQ3MWU0MGU5NTc1ZGIzMDk4ODY0ZjNiOTAxYzhiMDY3MDE1MjllN2E0NjFkOGQwNjhiZDdjMGU0OGY1YjkyNTllM2U1YmQiLCJpYXQiOjE3NTg2MjM3NDAuOTU3NzU1LCJuYmYiOjE3NTg2MjM3NDAuOTU3NzYsImV4cCI6MTc5MDE1OTc0MC45MzUxNjksInN1YiI6IjQiLCJzY29wZXMiOltdfQ.i76MdLzbPiW6Ky-wUQjTS2iLEhpWfrSspoDhK6EHDc21V1NxIQ6IyANoo8jw1Rd56RrOPesqZzyj-eRq_LRFV8q8eF8ALRZyCd0zMrg70N3xjH5U7bmK-PW-e5Ppyq54CnjrnvTlSgsoKZh4OVk95NAlsW-99KBgF0BUsJmpvKeQtd7EfiMXJjSv38hXLFMME7_PdPxaH0TJPx9eqVhujicss9K5mURDCRXIZO-_hAXh6V-BmJ2E40ochKmv9cQNoPbCMrLVQkPkRjMcwCpJh8GUvTMfj5Fja3guQcoLwfENEq4uKQV0WJYoci3YjGmTxQVvMasRfPDqJMbYJPmjZY_AsFKRO5mlumJgxZv8_gtY6Zmaw8NvRKjk6MGatgKurBfhrXHC0YX9-u3WPa3F7EpCqoR0Zvs-0O5QJN0Osx4rw1-5tdwQ9mwlkmMUSwMfOIbz1UURsscwE8cl4xZO31Q5v3EGeiqeYpELZLygPQj2_2gpLddVMxkYpT3d-F-aenIvoae4BNjTXmDDF5TfIJpNSYLpwD1EdWTEcouW8K2xCD1VeOutfIZUVAYslqAJu2PBcF3-bevY0ibrFk5zB-M2LzQEVkwvir95h5yQKQLd9HtAfBYv2VHD5fqkcmCVLNQQZhrGohu-zuhle3XooRdht4AlzElYAYrXYIMIyZQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    // \"uuid\" : \"6a4e6481-0471-4837-8226-c22945deac92\",         // Need in commet edit time\r\n    \"post_uuid\": \"02c74349-cde4-4c24-af85-71fe67c1018e\",\r\n    \"comment\": \"Lorem\",\r\n    \"parent_uuid\": \"887f8cf8-d11b-4024-8739-c923daf0f1f3\"       // when reply\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}add-comment-in-post",
+					"host": [
+						"{{base_url}}add-comment-in-post"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Follow Unfollow",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiNjU0NzljMmRhNzQ3MWU0MGU5NTc1ZGIzMDk4ODY0ZjNiOTAxYzhiMDY3MDE1MjllN2E0NjFkOGQwNjhiZDdjMGU0OGY1YjkyNTllM2U1YmQiLCJpYXQiOjE3NTg2MjM3NDAuOTU3NzU1LCJuYmYiOjE3NTg2MjM3NDAuOTU3NzYsImV4cCI6MTc5MDE1OTc0MC45MzUxNjksInN1YiI6IjQiLCJzY29wZXMiOltdfQ.i76MdLzbPiW6Ky-wUQjTS2iLEhpWfrSspoDhK6EHDc21V1NxIQ6IyANoo8jw1Rd56RrOPesqZzyj-eRq_LRFV8q8eF8ALRZyCd0zMrg70N3xjH5U7bmK-PW-e5Ppyq54CnjrnvTlSgsoKZh4OVk95NAlsW-99KBgF0BUsJmpvKeQtd7EfiMXJjSv38hXLFMME7_PdPxaH0TJPx9eqVhujicss9K5mURDCRXIZO-_hAXh6V-BmJ2E40ochKmv9cQNoPbCMrLVQkPkRjMcwCpJh8GUvTMfj5Fja3guQcoLwfENEq4uKQV0WJYoci3YjGmTxQVvMasRfPDqJMbYJPmjZY_AsFKRO5mlumJgxZv8_gtY6Zmaw8NvRKjk6MGatgKurBfhrXHC0YX9-u3WPa3F7EpCqoR0Zvs-0O5QJN0Osx4rw1-5tdwQ9mwlkmMUSwMfOIbz1UURsscwE8cl4xZO31Q5v3EGeiqeYpELZLygPQj2_2gpLddVMxkYpT3d-F-aenIvoae4BNjTXmDDF5TfIJpNSYLpwD1EdWTEcouW8K2xCD1VeOutfIZUVAYslqAJu2PBcF3-bevY0ibrFk5zB-M2LzQEVkwvir95h5yQKQLd9HtAfBYv2VHD5fqkcmCVLNQQZhrGohu-zuhle3XooRdht4AlzElYAYrXYIMIyZQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"following_id\" : \"291b3be9-b2c5-4f2f-9222-b64fe6f617f1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}follow-unfollow",
+					"host": [
+						"{{base_url}}follow-unfollow"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "My Followers",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiZGI0YTUxNzZiMTA4ODg0ZmFlNWFiZDhmYjg2M2Y3YmFkODc3YmE5NjExNmUyZDI0MzFjNzZlNGY4NTQ2YzJlYTYwNGZkYWI0ZjVlNzQ3MTYiLCJpYXQiOjE3NTg3ODQ4NzQuNjIzMzU4LCJuYmYiOjE3NTg3ODQ4NzQuNjIzMzYsImV4cCI6MTc5MDMyMDg3NC42MDIxNjMsInN1YiI6IjQiLCJzY29wZXMiOltdfQ.gHmPBqgI73Dx-OHFqX7o191kDFpkZj0tG6oxCYIIew3bL8u-CoQKkr6LFYg-cuWZx_I9baB_xkSSr5akjq9jj9xFSZ5l6dBAFO93GvpT8kRI3lrpIE9xzaQCbgZAWoWMkQneA6i-__4IOzsSsjYKd62R1utzeQAjgngPJKpGd9Aa3maNERxUZWnoGV6LPnVmBgV7fFy1hIBHESQHIbaXiM8xzmaRWpow71mIOLWs-5OOImR8F1VadQjmZDU_JVm1Og82CEjM7VhzYUyUcSOg0AnW5uACWa8IzMHV-iX7MsnMrQi15wm5GYwFPTfKX2GRoH67zB4dn3llPhMcjbh5FZvz831uusd4IJB_OcxK_yNz55K__NXS6F2QwdDV68hVV9P2QC6UzcCcFMtvsiKr8jIrJUsqDNzVAvfkkOSWb6RGVNclkbdMiui1QMT3W3uPYKNFiB0BfIP1wuIFwsvaF3b-sGX81hlDhyvXmIty9Dzd4IKplS2l9NIgCKv_DyGrj3RYz4GpIDX7-XVt0fJgAeU0zMbK5ns4SYSpleGTqBEJ296OXbfhp8PMbD8NQX4zIEvJGiDuzfRnE0FQ6wwUrs-GbZM2Prx2_BPBWLa8ASRE6bQAisVRUSAxudPEjUy4EIEB5-XreMkricxq6tO2uLkEWNWwa99XYh8LTwSu164",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}my-followers",
+					"host": [
+						"{{base_url}}my-followers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Explore List",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiMDkyNWQ5M2M5MDM2NTVlYjZmY2U1YzRjNzhmZGNjNTdkN2EzMmIxNzlmYjNhYzFhMDBjZGFiNWI0NGI4NGY2NTk0NzU0ZTUxZDkwNzlhNmUiLCJpYXQiOjE3NTg3MDUyNTEuOTE4NjE4LCJuYmYiOjE3NTg3MDUyNTEuOTE4NjIsImV4cCI6MTc5MDI0MTI1MS45MTM2Mywic3ViIjoiNiIsInNjb3BlcyI6W119.S7T5J4EkGYzpbUAJsszW4fPpr_LJ4UXsqKPAhiPiJyQ6F1JiWHFWdKPIVQcINojkw_2dZfXgk8NQlJUVygpimSkG4t1Z5IiSF3iV-E99su4vyoAksBhObmqky8JEKPqyNFIVjbrfrKJgXfHQXyMR5Z98rs3sTr6nWOLpG3sk0q5ohgqXHYd2WJ_I8RoU5_T-aXwi8HEuIJTmCY606bDMvdUA2xNq_yZ1jm1gufvlrVkCRsbjfk8KA4guAM7srJiw6HxDbWxrR_rGZojHB7qJPpVKjAYHXSqKVa2dp0Wd1CZGOGzbGhIgNzrkLmX93evzFTF7xJj5lI5dyAGhrNKv-JqKQ4De3nTsKqF6Ss3klvlFNa3wnZbwLL710nN7r0JdCbYmfbHj5svsoCPG4bIH1sXEdxQpuKUpHY4Cv-WV-kR2pOxZu1v4rDwGEoGq5FnUhSVLeu-15-0Du99o7EInCNJ1SEzBURik9bQbdn_M9dOmnAUXSMjfGk-FfCHOHAv_ZGklKYTaKdYXl1rF8nYbkxw80cMqb2VDBlOXb_MxcBHtDMavGohjq2Z1JMnIRy8-qGL9i0MOOrqJF7inVQRGP7apXlqD7HoCbKtS0__T13cN-es_era0CgdHHn8sW8VUWB-73VYEG-XoyjrbelzICugO3o5rU6X4DgI8WHVyzqw",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}explore-list",
+					"host": [
+						"{{base_url}}explore-list"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Edit Story",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiZGI0YTUxNzZiMTA4ODg0ZmFlNWFiZDhmYjg2M2Y3YmFkODc3YmE5NjExNmUyZDI0MzFjNzZlNGY4NTQ2YzJlYTYwNGZkYWI0ZjVlNzQ3MTYiLCJpYXQiOjE3NTg3ODQ4NzQuNjIzMzU4LCJuYmYiOjE3NTg3ODQ4NzQuNjIzMzYsImV4cCI6MTc5MDMyMDg3NC42MDIxNjMsInN1YiI6IjQiLCJzY29wZXMiOltdfQ.gHmPBqgI73Dx-OHFqX7o191kDFpkZj0tG6oxCYIIew3bL8u-CoQKkr6LFYg-cuWZx_I9baB_xkSSr5akjq9jj9xFSZ5l6dBAFO93GvpT8kRI3lrpIE9xzaQCbgZAWoWMkQneA6i-__4IOzsSsjYKd62R1utzeQAjgngPJKpGd9Aa3maNERxUZWnoGV6LPnVmBgV7fFy1hIBHESQHIbaXiM8xzmaRWpow71mIOLWs-5OOImR8F1VadQjmZDU_JVm1Og82CEjM7VhzYUyUcSOg0AnW5uACWa8IzMHV-iX7MsnMrQi15wm5GYwFPTfKX2GRoH67zB4dn3llPhMcjbh5FZvz831uusd4IJB_OcxK_yNz55K__NXS6F2QwdDV68hVV9P2QC6UzcCcFMtvsiKr8jIrJUsqDNzVAvfkkOSWb6RGVNclkbdMiui1QMT3W3uPYKNFiB0BfIP1wuIFwsvaF3b-sGX81hlDhyvXmIty9Dzd4IKplS2l9NIgCKv_DyGrj3RYz4GpIDX7-XVt0fJgAeU0zMbK5ns4SYSpleGTqBEJ296OXbfhp8PMbD8NQX4zIEvJGiDuzfRnE0FQ6wwUrs-GbZM2Prx2_BPBWLa8ASRE6bQAisVRUSAxudPEjUy4EIEB5-XreMkricxq6tO2uLkEWNWwa99XYh8LTwSu164",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "Lorem",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "file[]",
+							"type": "file",
+							"src": "///SSILAD/folder redirection/maity.ankur/Downloads/file_example_MP4_1920_18MG.mp4"
+						},
+						{
+							"key": "uuid",
+							"value": "fd58923c-e2f3-4ae0-8d71-fa7bdb5405ab",
+							"description": "Need edit time",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}add-edit-story",
+					"host": [
+						"{{base_url}}add-edit-story"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "My Story",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiZGI0YTUxNzZiMTA4ODg0ZmFlNWFiZDhmYjg2M2Y3YmFkODc3YmE5NjExNmUyZDI0MzFjNzZlNGY4NTQ2YzJlYTYwNGZkYWI0ZjVlNzQ3MTYiLCJpYXQiOjE3NTg3ODQ4NzQuNjIzMzU4LCJuYmYiOjE3NTg3ODQ4NzQuNjIzMzYsImV4cCI6MTc5MDMyMDg3NC42MDIxNjMsInN1YiI6IjQiLCJzY29wZXMiOltdfQ.gHmPBqgI73Dx-OHFqX7o191kDFpkZj0tG6oxCYIIew3bL8u-CoQKkr6LFYg-cuWZx_I9baB_xkSSr5akjq9jj9xFSZ5l6dBAFO93GvpT8kRI3lrpIE9xzaQCbgZAWoWMkQneA6i-__4IOzsSsjYKd62R1utzeQAjgngPJKpGd9Aa3maNERxUZWnoGV6LPnVmBgV7fFy1hIBHESQHIbaXiM8xzmaRWpow71mIOLWs-5OOImR8F1VadQjmZDU_JVm1Og82CEjM7VhzYUyUcSOg0AnW5uACWa8IzMHV-iX7MsnMrQi15wm5GYwFPTfKX2GRoH67zB4dn3llPhMcjbh5FZvz831uusd4IJB_OcxK_yNz55K__NXS6F2QwdDV68hVV9P2QC6UzcCcFMtvsiKr8jIrJUsqDNzVAvfkkOSWb6RGVNclkbdMiui1QMT3W3uPYKNFiB0BfIP1wuIFwsvaF3b-sGX81hlDhyvXmIty9Dzd4IKplS2l9NIgCKv_DyGrj3RYz4GpIDX7-XVt0fJgAeU0zMbK5ns4SYSpleGTqBEJ296OXbfhp8PMbD8NQX4zIEvJGiDuzfRnE0FQ6wwUrs-GbZM2Prx2_BPBWLa8ASRE6bQAisVRUSAxudPEjUy4EIEB5-XreMkricxq6tO2uLkEWNWwa99XYh8LTwSu164",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}my-story",
+					"host": [
+						"{{base_url}}my-story"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Global Story",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiZGI0YTUxNzZiMTA4ODg0ZmFlNWFiZDhmYjg2M2Y3YmFkODc3YmE5NjExNmUyZDI0MzFjNzZlNGY4NTQ2YzJlYTYwNGZkYWI0ZjVlNzQ3MTYiLCJpYXQiOjE3NTg3ODQ4NzQuNjIzMzU4LCJuYmYiOjE3NTg3ODQ4NzQuNjIzMzYsImV4cCI6MTc5MDMyMDg3NC42MDIxNjMsInN1YiI6IjQiLCJzY29wZXMiOltdfQ.gHmPBqgI73Dx-OHFqX7o191kDFpkZj0tG6oxCYIIew3bL8u-CoQKkr6LFYg-cuWZx_I9baB_xkSSr5akjq9jj9xFSZ5l6dBAFO93GvpT8kRI3lrpIE9xzaQCbgZAWoWMkQneA6i-__4IOzsSsjYKd62R1utzeQAjgngPJKpGd9Aa3maNERxUZWnoGV6LPnVmBgV7fFy1hIBHESQHIbaXiM8xzmaRWpow71mIOLWs-5OOImR8F1VadQjmZDU_JVm1Og82CEjM7VhzYUyUcSOg0AnW5uACWa8IzMHV-iX7MsnMrQi15wm5GYwFPTfKX2GRoH67zB4dn3llPhMcjbh5FZvz831uusd4IJB_OcxK_yNz55K__NXS6F2QwdDV68hVV9P2QC6UzcCcFMtvsiKr8jIrJUsqDNzVAvfkkOSWb6RGVNclkbdMiui1QMT3W3uPYKNFiB0BfIP1wuIFwsvaF3b-sGX81hlDhyvXmIty9Dzd4IKplS2l9NIgCKv_DyGrj3RYz4GpIDX7-XVt0fJgAeU0zMbK5ns4SYSpleGTqBEJ296OXbfhp8PMbD8NQX4zIEvJGiDuzfRnE0FQ6wwUrs-GbZM2Prx2_BPBWLa8ASRE6bQAisVRUSAxudPEjUy4EIEB5-XreMkricxq6tO2uLkEWNWwa99XYh8LTwSu164",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}global-story",
+					"host": [
+						"{{base_url}}global-story"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

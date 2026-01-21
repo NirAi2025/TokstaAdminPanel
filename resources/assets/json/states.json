@@ -1,0 +1,49 @@
+{
+    "states": [
+        {
+            "id": "1",
+            "name": "Burgenland",
+            "country_id": "1"
+        },
+        {
+            "id": "2",
+            "name": "Kärnten",
+            "country_id": "1"
+        },
+        {
+            "id": "3",
+            "name": "Niederösterreich",
+            "country_id": "1"
+        },
+        {
+            "id": "4",
+            "name": "Oberösterreich",
+            "country_id": "1"
+        },
+        {
+            "id": "5",
+            "name": "Salzburg",
+            "country_id": "1"
+        },
+        {
+            "id": "6",
+            "name": "Steiermark",
+            "country_id": "1"
+        },
+        {
+            "id": "7",
+            "name": "Tirol",
+            "country_id": "1"
+        },
+        {
+            "id": "8",
+            "name": "Vorarlberg",
+            "country_id": "1"
+        },
+        {
+            "id": "9",
+            "name": "Wien",
+            "country_id": "1"
+        }
+    ]
+}

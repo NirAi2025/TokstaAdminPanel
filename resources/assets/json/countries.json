@@ -1,0 +1,10 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "sortname": "AT",
+      "name": "Österreich",
+      "phoneCode": 43
+    }
+  ]
+}
