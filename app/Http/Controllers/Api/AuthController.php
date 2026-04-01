@@ -280,17 +280,17 @@ class AuthController extends BaseController
                 if (! auth()->user()->is_active) {
                     auth()->logout();
 
-                    return $this->responseJson(false, 200, 'Oh no! Your Account has been deactivated. Please contact admin', []);
+                    return $this->responseJson(false, 200, 'Oh nein! Ihr Konto wurde deaktiviert. Bitte kontaktieren Sie den Administrator.', []);
                 }
                 if (! auth()->user()->is_approve) {
                     auth()->logout();
 
-                    return $this->responseJson(false, 200, 'Oh no! Your Account has been pending for approval. Please contact admin', []);
+                    return $this->responseJson(false, 200, 'Oh nein! Ihr Konto wartet noch auf Genehmigung. Bitte kontaktieren Sie den Administrator.', []);
                 }
                 if (auth()->user()->is_blocked) {
                     auth()->logout();
 
-                    return $this->responseJson(false, 200, 'Oh no! Your Account has been blocked. Please contact admin', []);
+                    return $this->responseJson(false, 200, 'Oh nein! Ihr Konto wurde gesperrt. Bitte kontaktieren Sie den Administrator.', []);
                 }
                 DB::commit();
                 $status = true;
@@ -865,7 +865,9 @@ class AuthController extends BaseController
     public function categoryListWhichHaveProducts(Request $request)
     {
         try {
-            $categories = Category::has('products')->where('is_active', 1)->get();
+            $categories = Category::whereHas('products', function ($query) {
+                $query->where('is_active', 1);
+            })->where('is_active', 1)->get();
             if (! empty($categories)) {
                 $status = true;
                 $code = 200;

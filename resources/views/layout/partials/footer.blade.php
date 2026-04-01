@@ -10,14 +10,14 @@
         <!--begin::Copyright-->
         <div class="text-dark order-2 order-md-1">
             <span class="text-muted fw-semibold me-1">Copyright &copy; {{ date('Y') }}</span>
-            <span class="text-gray-800 text-hover-primary"><strong>Toksta</strong> All rights reserved.</span>
+            <span class="text-gray-800 text-hover-primary"><strong>Klyro</strong> All rights reserved.</span>
         </div>
         <!--end::Copyright-->
         <!--begin::Menu-->
         <div class="text-dark order-2 order-md-1">
             <span class="text-muted fw-semibold me-1">Assembled & Modified by</span>
-            <a href="https://www.mikas.at/" target="_blank"
-                class="text-gray-800 text-hover-primary"><strong><u>MIKAS ISP Werbe GmbH</u></strong></a>
+            <a href="https://www.mikas.at/" target="_blank" class="text-gray-800 text-hover-primary"><strong><u>MIKAS ISP
+                        Werbe GmbH</u></strong></a>
         </div>
         <!--end::Menu-->
     </div>

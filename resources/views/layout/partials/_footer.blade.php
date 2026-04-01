@@ -40,9 +40,9 @@
     $(document).ready(function() {
         const pageHeading = $('.page-heading').html().trim();
         if (pageHeading != '') {
-            $('.title').html(`Toksta | ${pageHeading}`);
+            $('.title').html(`Klyro | ${pageHeading}`);
         } else {
-            $('.title').html(`Toksta`);
+            $('.title').html(`Klyro`);
         }
     });
     $(document).ready(function() {

@@ -99,13 +99,13 @@ $(".table").on("click", ".deleteData", function (e) {
     var uuid = $this.data("uuid");
     var find = $this.data("table");
     Swal.fire({
-        title: trans("Are you sure you want to delete it?"),
-        text: trans("You wont be able to revert this action!!"),
+        title: "Are you sure you want to delete it?",
+        text: "You wont be able to revert this action!!",
         icon: "warning",
         showCancelButton: true,
         confirmButtonColor: "#3085d6",
         cancelButtonColor: "#d33",
-        confirmButtonText: trans("Yes, delete it!"),
+        confirmButtonText: "Yes, delete it!",
     }).then((result) => {
         if (result.isConfirmed) {
             $.ajax({
@@ -123,7 +123,7 @@ $(".table").on("click", ".deleteData", function (e) {
                         //     showConfirmButton: false,
                         //     timer: 1500,
                         // });
-                        toastr.success(trans("Deleted Successfully"));
+                        toastr.success("Deleted Successfully");
                         setTimeout(() => {
                             location.reload();
                         }, 1500);
@@ -134,7 +134,7 @@ $(".table").on("click", ".deleteData", function (e) {
                         //     showConfirmButton: false,
                         //     timer: 2000,
                         // });
-                        toastr.error(trans("We are facing some technical issue now"));
+                        toastr.error("We are facing some technical issue now");
                     }
                 },
                 error: function (response) {
@@ -145,7 +145,7 @@ $(".table").on("click", ".deleteData", function (e) {
                     //     timer: 1500,
                     // });
                     toastr.error(
-                        trans("We are facing some technical issue now. Please try again after some time")
+                        "We are facing some technical issue now. Please try again after some time"
                     );
                 },
             });
@@ -159,13 +159,13 @@ $(".table").on("click", ".isVerified", function (e) {
     const find = $(this).attr("data-table");
     const action = baseUrl + "/ajax/status/change";
     Swal.fire({
-        title: trans("Are you sure you want to change it?"),
-        text: trans("The status will be changed"),
+        title: "Are you sure you want to change it?",
+        text: "The status will be changed",
         icon: "warning",
         showCancelButton: true,
         confirmButtonColor: "#3085d6",
         cancelButtonColor: "#d33",
-        confirmButtonText: trans("Yes, Change it!"),
+        confirmButtonText: "Yes, Change it!",
     }).then((result) => {
         if (result.isConfirmed) {
             $.ajax({
@@ -184,7 +184,7 @@ $(".table").on("click", ".isVerified", function (e) {
                     //     showConfirmButton: false,
                     //     timer: 1500,
                     // });
-                    toastr.success(trans("Status Changed Successfully"));
+                    toastr.success("Status Changed Successfully");
                     setTimeout(() => {
                         location.reload();
                     }, 1500);
@@ -197,7 +197,7 @@ $(".table").on("click", ".isVerified", function (e) {
                     //     timer: 1500,
                     // });
                     toastr.error(
-                        trans("We are facing some technical issue now. Please try again after some time")
+                        "We are facing some technical issue now. Please try again after some time"
                     );
                 },
             });

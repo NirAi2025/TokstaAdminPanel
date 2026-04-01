@@ -77,6 +77,12 @@
                                                         <a class="menu-link px-3"
                                                             href="{{ route('admin.user.add', $detail->uuid) }}">Edit</a>
                                                     </div>
+                                                    <div class="menu-item px-3">
+                                                        <a href="javascript:void(0)" data-table="users"
+                                                            data-uuid="{{ $detail->uuid }}"
+                                                            class="menu-link px-3 custom-data-table deleteData"
+                                                            data-kt-customer-table-filter="delete_row">Delete</a>
+                                                    </div>
                                                 </div>
                                             </td>
                                         </tr>

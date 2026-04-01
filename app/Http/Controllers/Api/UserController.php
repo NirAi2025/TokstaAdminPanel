@@ -98,7 +98,7 @@ class UserController extends BaseController
             ->where('user_id', Auth::id())
             ->pluck('blocked_id')
             ->toArray();
-        $query = User::whereNotIn('id', $blockIds)->where(['user_type' => $request->user_type, 'is_approve' => 1, 'is_blocked' => 0])->whereNotIn('id', [Auth::user()->id]);
+        $query = User::whereNotIn('id', $blockIds)->where(['user_type' => $request->user_type, 'is_approve' => 1, 'is_blocked' => 0, 'is_active' => 1])->whereNotIn('id', [Auth::user()->id]);
 
         if ($request->has('search')) {
             $query = $query->where(function ($q) use ($request) {
@@ -664,9 +664,15 @@ class UserController extends BaseController
         try {
             $followedUserIds = auth()->user()->followers()->pluck('id')->toArray();
             $reels = Reel::whereNotIn('user_id', array_merge($followedUserIds, [auth()->user()->id]))
+                ->whereHas('user', function ($query) {
+                    $query->where('is_active', 1)->whereNull('deleted_at');
+                })
                 ->inRandomOrder()
                 ->get();
             $feedPosts = FeedWithPost::whereNotIn('user_id', array_merge($followedUserIds, [auth()->user()->id]))
+                ->whereHas('user', function ($query) {
+                    $query->where('is_active', 1)->whereNull('deleted_at');
+                })
                 ->inRandomOrder()
                 ->get();
             $data = $reels->merge($feedPosts);
@@ -704,7 +710,10 @@ class UserController extends BaseController
         }
         DB::beginTransaction();
         try {
-            $followUser = User::where('uuid', $request->following_id)->first();
+            $followUser = User::where('uuid', $request->following_id)->where('is_active', 1)->first();
+            if (! $followUser) {
+                return $this->responseJson(false, 404, 'User not found.', []);
+            }
 
             $postData = [
                 'follower_id' => auth()->user()->id,
@@ -794,7 +803,10 @@ class UserController extends BaseController
             return $this->responseJson(false, 422, $validator->errors()->first(), []);
         }
         try {
-            $followUser = User::where('uuid', $request->follower_id)->first();
+            $followUser = User::where('uuid', $request->follower_id)->where('is_active', 1)->first();
+            if (! $followUser) {
+                return $this->responseJson(false, 404, 'User not found.', []);
+            }
 
             if ($request->status == 1) {
                 FollowRequest::where('follower_id', $followUser->id)->where('following_id', auth()->user()->id)->update([
@@ -1020,7 +1032,7 @@ class UserController extends BaseController
             return $this->responseJson($status, $code, $message, $response);
         }
         try {
-            $data = User::where('uuid', $request->uuid)->first();
+            $data = User::where('uuid', $request->uuid)->where('is_active', 1)->first();
             if (! empty($data)) {
                 $followRequest = FollowRequest::where('follower_id', auth()->user()->id)->where('following_id', $data->id)->where('status', 0)->first();
                 $status = true;
@@ -1080,7 +1092,7 @@ class UserController extends BaseController
                 'description' => $request->description,
                 'additional_desc' => $request->additional_desc,
                 'slug' => $request->slug,
-                'mrp' => $request->mrp,
+                'mrp' => $request->mrp ?? $request->price,
                 'price' => $request->price,
                 'user_id' => auth()->user()->id,
             ];
@@ -2764,7 +2776,7 @@ class UserController extends BaseController
         }
 
         try {
-            $seller = User::where('uuid', $request->seller_id)->first();
+            $seller = User::where('uuid', $request->seller_id)->where('is_active', 1)->first();
 
             if (! $seller) {
                 return $this->responseJson(false, 404, 'Seller not found.', []);

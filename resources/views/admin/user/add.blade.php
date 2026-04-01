@@ -49,7 +49,7 @@
                                                 <span class="astrict_sign">*</span>
                                             </label>
                                             <div class="fv-row">
-												
+
                                                 @if (!empty($details->profile_image))
                                                     <style>
                                                         .image-input-placeholder {
@@ -74,17 +74,19 @@
                                                 <div class="image-input image-input-empty image-input-outline image-input-placeholder"
                                                     data-kt-image-input="true">
                                                     <div class="image-input-wrapper w-125px h-125px"></div>
-														<div class="input-wrapper btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow" data-kt-image-input-action="change" data-bs-toggle="tooltip">
-														<div class="img_edit_btn_icon">
+                                                    <label
+                                                        class="input-wrapper btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                                        data-kt-image-input-action="change" data-bs-toggle="tooltip">
+                                                        <div class="img_edit_btn_icon">
                                                             <i class="fa-solid fa-pen"></i>
-															 <input type="file" name="file" accept=".png, .jpg, .jpeg"
-                                                            id="file" />
-                                                        <input type="hidden" name="avatar_remove" />
+                                                            <input type="file" name="file" accept=".png, .jpg, .jpeg"
+                                                                id="file" />
+                                                            <input type="hidden" name="avatar_remove" />
                                                         </div>
-                                                       
-													  </div>
-														
-                                                    
+
+                                                    </label>
+
+
                                                     <span
                                                         class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
                                                         data-kt-image-input-action="cancel" data-bs-toggle="tooltip"
@@ -97,9 +99,9 @@
                                                         title="Remove logo">
                                                         <i class="bi bi-x fs-2"></i>
                                                     </span>
-														
+
                                                 </div>
-												
+
                                                 <div class="form-text" style="font-size: 10px; color: #000 !important;">
                                                     Allowed file
                                                     types: png, jpg, jpeg.

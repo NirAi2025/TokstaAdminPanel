@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <title>Toksta | Delete Account</title>
+    <title>Klyro | Delete Account</title>
     <meta charset="utf-8" />
     <link rel="canonical" href="{{ asset('assets/logo/custom-2.svg') }}" />
     <link rel="shortcut icon" href="{{ asset('assets/media/logos/favicon.png') }}" />

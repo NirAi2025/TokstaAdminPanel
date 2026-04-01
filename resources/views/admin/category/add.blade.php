@@ -37,52 +37,45 @@
                                                 <!-- <span class="asterisk_sign">*</span> -->
                                             </label>
                                             <div class="fv-row">
-											
-                                                @if (!empty($details->file))
-                                                    <style>
-                                                        .image-input-placeholder {
-                                                            background-image: url('{{ $details->image_path }}');
-                                                        }
 
-                                                        [data-bs-theme="dark"] .image-input-placeholder {
-                                                            background-image: url('{{ $details->image_path }}');
-                                                        }
-                                                    </style>
-                                                @else
-                                                    <style>
-                                                        .image-input-placeholder {
-                                                            background-image: url("{{ asset('/assets/media/svg/files/blank-image.svg') }}");
-                                                        }
+                                                <style>
+                                                    .image-input-placeholder {
+                                                        background-image: url("{{ asset('/assets/media/svg/files/blank-image.svg') }}");
+                                                    }
 
-                                                        [data-bs-theme="dark"] .image-input-placeholder {
-                                                            background-image: url("{{ asset('/assets/media/svg/files/blank-image-dark.svg') }}");
-                                                        }
-                                                    </style>
-                                                @endif
-                                                <div class="image-input image-input-empty image-input-outline image-input-placeholder"
+                                                    [data-bs-theme="dark"] .image-input-placeholder {
+                                                        background-image: url("{{ asset('/assets/media/svg/files/blank-image-dark.svg') }}");
+                                                    }
+                                                </style>
+                                                <div class="image-input {{ !empty($details->file) ? '' : 'image-input-empty' }} image-input-outline image-input-placeholder"
                                                     data-kt-image-input="true">
-                                                    <div class="image-input-wrapper w-125px h-125px"></div>
-                                                    <div class="input-wrapper btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow" data-kt-image-input-action="change" data-bs-toggle="tooltip">
-														<div class="img_edit_btn_icon">
+                                                    <div class="image-input-wrapper w-125px h-125px"
+                                                        {!! !empty($details->file) ? 'style="background-image: url(' . $details->image_path . ')"' : '' !!}></div>
+                                                    <label
+                                                        class="input-wrapper btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                                        data-kt-image-input-action="change" data-bs-toggle="tooltip">
+                                                        <div class="img_edit_btn_icon">
                                                             <i class="fa-solid fa-pen"></i>
-															 <input type="file" name="file" accept=".png, .jpg, .jpeg"
-                                                            id="file" />
-                                                        <input type="hidden" name="avatar_remove" />
+                                                            <input type="file" name="file" accept=".png, .jpg, .jpeg"
+                                                                id="file" />
+                                                            <input type="hidden" name="avatar_remove" />
                                                         </div>
-                                                       
-													  </div>
+
+                                                    </label>
                                                     <span
                                                         class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
                                                         data-kt-image-input-action="cancel" data-bs-toggle="tooltip"
                                                         title="Cancel image">
                                                         <i class="fa-solid fa-xmark"></i>
                                                     </span>
-                                                    <span
-                                                        class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
-                                                        data-kt-image-input-action="remove" data-bs-toggle="tooltip"
-                                                        title="Remove logo">
-                                                        <i class="bi bi-x fs-2"></i>
-                                                    </span>
+                                                    @if (!empty($details->file))
+                                                        <span
+                                                            class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                                            data-kt-image-input-action="remove" data-bs-toggle="tooltip"
+                                                            title="Remove logo">
+                                                            <i class="bi bi-x fs-2"></i>
+                                                        </span>
+                                                    @endif
                                                 </div>
                                                 <div class="form-text" style="font-size: 10px; color: #000 !important;">
                                                     Allowed file
@@ -143,7 +136,8 @@
                                             <div class="input-group">
                                                 <input type="text" value="{{ $details->color_code ?? '#00AABB' }}"
                                                     name="color_picker" class="form-control" id="color_code_input"
-                                                    style="background-color: {{ $details->color_code ?? '#00AABB' }};" readonly/>
+                                                    style="background-color: {{ $details->color_code ?? '#00AABB' }};"
+                                                    readonly />
 
                                                 <div class="input-group-append">
                                                     <span class="input-group-text goTo"
@@ -155,8 +149,9 @@
                                             <div class="form-group">
                                                 <label for="color_picker" class="label-style">Change Color</label>
                                                 <span class="asterisk_sign">*</span>
-                                                <input style="height: 40px;" type="color" id="color_picker" name="color_picker"
-                                                    class="form-control" value="{{ $details->color_code ?? '#00AABB' }}">
+                                                <input style="height: 40px;" type="color" id="color_picker"
+                                                    name="color_picker" class="form-control"
+                                                    value="{{ $details->color_code ?? '#00AABB' }}">
                                             </div>
                                         </div>
 
@@ -170,7 +165,7 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="row pt-2">
+                                    {{-- <div class="row pt-2">
                                         <div class="col-md-12">
                                             <div class="form-group">
                                                 <label for="description" class="label-style">Short Description</label>
@@ -178,7 +173,7 @@
                                                 <textarea class="form-control" name="description" id="description" cols="30" rows="4">{{ $details->description ?? null }}</textarea>
                                             </div>
                                         </div>
-                                    </div>
+                                    </div> --}}
 
                                     <div class="button add-btn-div-save-style">
                                         <button type="submit" id="submitBtn" class="btn btn-dark">

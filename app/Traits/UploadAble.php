@@ -180,7 +180,7 @@ trait UploadAble
                         if(!$isFileProcessed){
                             return false;
                         }
-                    }else if(in_array($fileExtension, ['jpg', 'jpeg', 'png'])){
+                    }else if(in_array($fileExtension, ['jpg', 'jpeg', 'png', 'webp'])){
                         $isFileProcessed = $this->imageResizeAndSave($file, $fileName, $fileVariations[$resizeType], $storageDisk);
 
                         if(!$isFileProcessed){

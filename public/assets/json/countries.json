@@ -5,6 +5,18 @@
       "sortname": "AT",
       "name": "Österreich",
       "phoneCode": 43
+    },
+    {
+      "id": 2,
+      "sortname": "DE",
+      "name": "Deutschland",
+      "phoneCode": 49
+    },
+    {
+      "id": 4,
+      "sortname": "CH",
+      "name": "Schweiz",
+      "phoneCode": 41
     }
   ]
 }

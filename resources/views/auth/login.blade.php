@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <title>Toksta | Login</title>
+    <title>Klyro | Login</title>
     <meta charset="utf-8" />
     <link rel="canonical" href="{{ asset('assets/logo/custom-2.svg') }}" />
     <link rel="shortcut icon" href="{{ asset('assets/media/logos/favicon.png') }}" />
@@ -41,7 +41,7 @@
                     <img class="theme-dark-show mx-auto mw-100 w-150px w-lg-300px mb-10 mb-lg-20"
                         src="{{ asset('assets/media/auth/agency-dark.png') }}" alt="" /> --}}
                     <div class="login-leftcon">
-                        <h1 class="fs-2qx fw-bold text-center mb-7">Toksta – Your world. Your shop.</h1>
+                        <h1 class="fs-2qx fw-bold text-center mb-7">Klyro – Your world. Your shop.</h1>
                         <div class="fs-base text-center fw-semibold">Share, like, shop - all in one app. Rediscover
                             social media and buy what you like
                             directly.

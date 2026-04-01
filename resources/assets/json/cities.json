@@ -10459,6 +10459,356 @@
       "id": "2092",
       "name": "Zwischenwasser",
       "state_id": "8"
+    },
+    {
+      "id": "2093",
+      "name": "Stuttgart",
+      "state_id": "10"
+    },
+    {
+      "id": "2094",
+      "name": "Mannheim",
+      "state_id": "10"
+    },
+    {
+      "id": "2095",
+      "name": "Karlsruhe",
+      "state_id": "10"
+    },
+    {
+      "id": "2096",
+      "name": "Freiburg im Breisgau",
+      "state_id": "10"
+    },
+    {
+      "id": "2097",
+      "name": "Heidelberg",
+      "state_id": "10"
+    },
+    {
+      "id": "2098",
+      "name": "München",
+      "state_id": "11"
+    },
+    {
+      "id": "2099",
+      "name": "Nürnberg",
+      "state_id": "11"
+    },
+    {
+      "id": "2100",
+      "name": "Augsburg",
+      "state_id": "11"
+    },
+    {
+      "id": "2101",
+      "name": "Regensburg",
+      "state_id": "11"
+    },
+    {
+      "id": "2102",
+      "name": "Berlin",
+      "state_id": "12"
+    },
+    {
+      "id": "2103",
+      "name": "Potsdam",
+      "state_id": "13"
+    },
+    {
+      "id": "2104",
+      "name": "Cottbus",
+      "state_id": "13"
+    },
+    {
+      "id": "2105",
+      "name": "Bremen",
+      "state_id": "14"
+    },
+    {
+      "id": "2106",
+      "name": "Bremerhaven",
+      "state_id": "14"
+    },
+    {
+      "id": "2107",
+      "name": "Hamburg",
+      "state_id": "15"
+    },
+    {
+      "id": "2108",
+      "name": "Frankfurt am Main",
+      "state_id": "16"
+    },
+    {
+      "id": "2109",
+      "name": "Wiesbaden",
+      "state_id": "16"
+    },
+    {
+      "id": "2110",
+      "name": "Kassel",
+      "state_id": "16"
+    },
+    {
+      "id": "2111",
+      "name": "Rostock",
+      "state_id": "17"
+    },
+    {
+      "id": "2112",
+      "name": "Schwerin",
+      "state_id": "17"
+    },
+    {
+      "id": "2113",
+      "name": "Hannover",
+      "state_id": "18"
+    },
+    {
+      "id": "2114",
+      "name": "Braunschweig",
+      "state_id": "18"
+    },
+    {
+      "id": "2115",
+      "name": "Oldenburg",
+      "state_id": "18"
+    },
+    {
+      "id": "2116",
+      "name": "Osnabrück",
+      "state_id": "18"
+    },
+    {
+      "id": "2117",
+      "name": "Köln",
+      "state_id": "19"
+    },
+    {
+      "id": "2118",
+      "name": "Düsseldorf",
+      "state_id": "19"
+    },
+    {
+      "id": "2119",
+      "name": "Dortmund",
+      "state_id": "19"
+    },
+    {
+      "id": "2120",
+      "name": "Essen",
+      "state_id": "19"
+    },
+    {
+      "id": "2121",
+      "name": "Mainz",
+      "state_id": "20"
+    },
+    {
+      "id": "2122",
+      "name": "Ludwigshafen am Rhein",
+      "state_id": "20"
+    },
+    {
+      "id": "2123",
+      "name": "Koblenz",
+      "state_id": "20"
+    },
+    {
+      "id": "2124",
+      "name": "Saarbrücken",
+      "state_id": "21"
+    },
+    {
+      "id": "2125",
+      "name": "Leipzig",
+      "state_id": "22"
+    },
+    {
+      "id": "2126",
+      "name": "Dresden",
+      "state_id": "22"
+    },
+    {
+      "id": "2127",
+      "name": "Chemnitz",
+      "state_id": "22"
+    },
+    {
+      "id": "2128",
+      "name": "Halle (Saale)",
+      "state_id": "23"
+    },
+    {
+      "id": "2129",
+      "name": "Magdeburg",
+      "state_id": "23"
+    },
+    {
+      "id": "2130",
+      "name": "Kiel",
+      "state_id": "24"
+    },
+    {
+      "id": "2131",
+      "name": "Lübeck",
+      "state_id": "24"
+    },
+    {
+      "id": "2132",
+      "name": "Erfurt",
+      "state_id": "25"
+    },
+    {
+      "id": "2133",
+      "name": "Jena",
+      "state_id": "25"
+    },
+    {
+      "id": "2134",
+      "name": "Aarau",
+      "state_id": "26"
+    },
+    {
+      "id": "2135",
+      "name": "Herisau",
+      "state_id": "27"
+    },
+    {
+      "id": "2136",
+      "name": "Appenzell",
+      "state_id": "28"
+    },
+    {
+      "id": "2137",
+      "name": "Liestal",
+      "state_id": "29"
+    },
+    {
+      "id": "2138",
+      "name": "Basel",
+      "state_id": "30"
+    },
+    {
+      "id": "2139",
+      "name": "Bern",
+      "state_id": "31"
+    },
+    {
+      "id": "2140",
+      "name": "Biel/Bienne",
+      "state_id": "31"
+    },
+    {
+      "id": "2141",
+      "name": "Fribourg",
+      "state_id": "32"
+    },
+    {
+      "id": "2142",
+      "name": "Genève",
+      "state_id": "33"
+    },
+    {
+      "id": "2143",
+      "name": "Glarus",
+      "state_id": "34"
+    },
+    {
+      "id": "2144",
+      "name": "Chur",
+      "state_id": "35"
+    },
+    {
+      "id": "2145",
+      "name": "Delémont",
+      "state_id": "36"
+    },
+    {
+      "id": "2146",
+      "name": "Luzern",
+      "state_id": "37"
+    },
+    {
+      "id": "2147",
+      "name": "Neuchâtel",
+      "state_id": "38"
+    },
+    {
+      "id": "2148",
+      "name": "Stans",
+      "state_id": "39"
+    },
+    {
+      "id": "2149",
+      "name": "Sarnen",
+      "state_id": "40"
+    },
+    {
+      "id": "2150",
+      "name": "Schaffhausen",
+      "state_id": "41"
+    },
+    {
+      "id": "2151",
+      "name": "Schwyz",
+      "state_id": "42"
+    },
+    {
+      "id": "2152",
+      "name": "Solothurn",
+      "state_id": "43"
+    },
+    {
+      "id": "2153",
+      "name": "St. Gallen",
+      "state_id": "44"
+    },
+    {
+      "id": "2154",
+      "name": "Frauenfeld",
+      "state_id": "45"
+    },
+    {
+      "id": "2155",
+      "name": "Lugano",
+      "state_id": "46"
+    },
+    {
+      "id": "2156",
+      "name": "Bellinzona",
+      "state_id": "46"
+    },
+    {
+      "id": "2157",
+      "name": "Altdorf",
+      "state_id": "47"
+    },
+    {
+      "id": "2158",
+      "name": "Sion",
+      "state_id": "48"
+    },
+    {
+      "id": "2159",
+      "name": "Lausanne",
+      "state_id": "49"
+    },
+    {
+      "id": "2160",
+      "name": "Zug",
+      "state_id": "50"
+    },
+    {
+      "id": "2161",
+      "name": "Zürich",
+      "state_id": "51"
+    },
+    {
+      "id": "2162",
+      "name": "Winterthur",
+      "state_id": "51"
     }
   ]
 }

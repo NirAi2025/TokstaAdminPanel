@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <title>Toksta | Privacy Policy</title>
+    <title>Klyro | Privacy Policy</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="canonical" href="{{ asset('assets/logo/custom-2.svg') }}" />

@@ -29,7 +29,7 @@ class CategoryController extends BaseController
                 $request->validate([
                     'title' => 'required|string',
                     'alias' => 'required|string|unique:categories,alias,'.$id,
-                    'description' => 'required|string',
+                    // 'description' => 'required|string',
                     // 'parent_id' => 'sometimes|exists:categories,id',
                     'file' => 'sometimes|image|mimes:jpeg,png,jpg,gif,svg',
                     'color_picker' => 'required|string|unique:categories,color_code,'.$id,
@@ -39,7 +39,7 @@ class CategoryController extends BaseController
                 $request->validate([
                     'title' => 'required|string',
                     'alias' => 'required|string|unique:categories,alias',
-                    'description' => 'required|string',
+                    // 'description' => 'required|string',
                     // 'parent_id' => 'sometimes|exists:categories,id',
                     'file' => 'sometimes|image|mimes:jpeg,png,jpg,gif,svg',
                     'color_picker' => 'required|string|unique:categories,color_code',
@@ -52,7 +52,7 @@ class CategoryController extends BaseController
                     'title' => $request->title,
                     'alias' => $request->alias,
                     'parent_id' => $request->parent_id,
-                    'description' => $request->description,
+                    // 'description' => $request->description,
                     'color_code' => $request->color_picker,
                     'type' => 1,
                 ];
@@ -63,6 +63,12 @@ class CategoryController extends BaseController
                     if ($isFileUploaded) {
                         $postData['file'] = $fileName;
                     }
+                } elseif ($request->avatar_remove == 1) {
+                    $category = Category::find($id);
+                    if ($category && ! empty($category->file)) {
+                        $this->deleteOne(config('constants.SITE_CATEGORY_UPLOAD_PATH').$category->file);
+                    }
+                    $postData['file'] = null;
                 }
                 $details = Category::updateOrCreate(['id' => $id], $postData);
                 DB::Commit();

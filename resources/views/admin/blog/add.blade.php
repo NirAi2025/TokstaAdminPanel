@@ -60,15 +60,17 @@
                                                 <div class="image-input image-input-empty image-input-outline image-input-placeholder"
                                                     data-kt-image-input="true">
                                                     <div class="image-input-wrapper w-125px h-125px"></div>
-                                                    <div class="input-wrapper btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow" data-kt-image-input-action="change" data-bs-toggle="tooltip">
-														<div class="img_edit_btn_icon">
+                                                    <label
+                                                        class="input-wrapper btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
+                                                        data-kt-image-input-action="change" data-bs-toggle="tooltip">
+                                                        <div class="img_edit_btn_icon">
                                                             <i class="fa-solid fa-pen"></i>
-															 <input type="file" name="file" accept=".png, .jpg, .jpeg"
-                                                            id="file" />
-                                                        <input type="hidden" name="avatar_remove" />
+                                                            <input type="file" name="file" accept=".png, .jpg, .jpeg"
+                                                                id="file" />
+                                                            <input type="hidden" name="avatar_remove" />
                                                         </div>
-                                                       
-													  </div>
+
+                                                    </label>
                                                     <span
                                                         class="btn btn-icon btn-circle btn-active-color-primary w-25px h-25px bg-body shadow"
                                                         data-kt-image-input-action="cancel" data-bs-toggle="tooltip"
@@ -93,16 +95,16 @@
                                                 <div class="col-md-12">
                                                     <div class="form-group">
                                                         <label for="title" class="label-style">Title</label>
-                                                        <input type="text" class="form-control fromAlias" placeholder="Enter Name"
-                                                            name="title" id="title"
+                                                        <input type="text" class="form-control fromAlias"
+                                                            placeholder="Enter Name" name="title" id="title"
                                                             value="{{ $details->title ?? null }}">
                                                     </div>
                                                 </div>
                                                 <div class="col-md-12 pt-4">
                                                     <div class="form-group">
                                                         <label for="slug" class="label-style">Slug</label>
-                                                        <input type="text" class="form-control toAlias" placeholder="Enter Slug"
-                                                            name="slug" id="slug"
+                                                        <input type="text" class="form-control toAlias"
+                                                            placeholder="Enter Slug" name="slug" id="slug"
                                                             value="{{ $details->slug ?? null }}" readonly>
                                                     </div>
                                                 </div>
@@ -133,17 +135,18 @@
                                             <div class="form-group">
                                                 <label for="meta_title" class="label-style">Meta Title</label>
                                                 <span class="astrict_sign">*</span>
-                                                <input type="text" class="form-control" placeholder="Enter meta description"
-                                                    name="meta_title" id="meta_title"
-                                                    value="{{ $details->meta_title ?? null }}">
+                                                <input type="text" class="form-control"
+                                                    placeholder="Enter meta description" name="meta_title"
+                                                    id="meta_title" value="{{ $details->meta_title ?? null }}">
                                             </div>
                                         </div>
                                         <div class="col-md-4">
                                             <div class="form-group">
                                                 <label for="meta_description" class="label-style">Meta Description</label>
                                                 <span class="astrict_sign">*</span>
-                                                <input type="text" class="form-control" placeholder="Enter meta description"
-                                                    name="meta_description" id="meta_description"
+                                                <input type="text" class="form-control"
+                                                    placeholder="Enter meta description" name="meta_description"
+                                                    id="meta_description"
                                                     value="{{ $details->meta_description ?? null }}">
                                             </div>
                                         </div>
@@ -168,15 +171,15 @@
     </div>
 
     @push('script')
-    <script src="//cdn.ckeditor.com/4.22.1/standard/ckeditor.js"></script>
-    <script>
-        $(document).ready(function() {
-            CKEDITOR.replace('description');
-        });
-        $('#submitBtn').click(function(e) {
-            var desc = CKEDITOR.instances['description'].getData();
-            $('#description').val(desc);
-        });
-    </script>
+        <script src="//cdn.ckeditor.com/4.22.1/standard/ckeditor.js"></script>
+        <script>
+            $(document).ready(function() {
+                CKEDITOR.replace('description');
+            });
+            $('#submitBtn').click(function(e) {
+                var desc = CKEDITOR.instances['description'].getData();
+                $('#description').val(desc);
+            });
+        </script>
     @endpush
 @endsection
