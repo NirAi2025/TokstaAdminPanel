@@ -36,7 +36,7 @@ class AuthController extends BaseController
     {
         Auth::logout();
 
-        return redirect('/');
+        return redirect()->route('admin.login');
     }
 
     public function forgotPassword(Request $request)

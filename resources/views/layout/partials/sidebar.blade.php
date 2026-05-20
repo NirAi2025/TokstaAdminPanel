@@ -3,7 +3,7 @@
     data-kt-drawer-direction="start" data-kt-drawer-toggle="#kt_app_sidebar_mobile_toggle">
     <div class="app-sidebar-logo px-6 sideHead" id="kt_app_sidebar_logo">
         <a href="javascript:void(0)">
-            <h3 class="h-40px app-sidebar-logo-default menu-title text-white" style="margin-left: 50px;">
+            <h3 class="h-40px app-sidebar-logo-default menu-title text-white" style="margin-left: 93px;">
                 <img alt="Logo" src="{{ asset('assets/media/logos/logo.png') }}"
                     class="h-40px app-sidebar-logo-default" />
             </h3>
@@ -289,7 +289,7 @@
                         </span>
                     </a>
                 </div>
-               {{--  <div data-kt-menu-trigger="{default: 'click', lg: 'hover'}" data-kt-menu-placement="right-start"
+                {{--  <div data-kt-menu-trigger="{default: 'click', lg: 'hover'}" data-kt-menu-placement="right-start"
                     class="menu-item menu-lg-down-accordion menu-sub-lg-down-indention">
                     <a href="{{ route('admin.coupon.list') }}">
                         <span class="menu-link {{ sidebarActive(['admin.coupon.*']) }}">

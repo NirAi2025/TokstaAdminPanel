@@ -331,7 +331,7 @@ class UserController extends BaseController
                 'title' => $request->title,
                 'description' => $request->description,
                 'user_id' => auth()->user()->id,
-                'category_id' => uuidtoid($request->category_id, 'categories'),
+                'category_id' => $request->category_id ? uuidtoid($request->category_id, 'categories') : null,
             ];
             $isCreated = FeedWithPost::updateOrCreate(['uuid' => $request->uuid], $postData);
             if (! empty($request->file)) {
